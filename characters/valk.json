@@ -1,0 +1,24 @@
+{
+  "name": "Valk",
+  "age": 22,
+  "appearance": "Composed stance; sharp gaze.",
+  "personality": [
+    "Perceptive",
+    "Confident",
+    "Measured"
+  ],
+  "interests": [
+    "Strategy",
+    "Fitness",
+    "Streaming culture"
+  ],
+  "relationships_summary": [
+    {
+      "character": "Group",
+      "details": "Curious observer; integrates smoothly."
+    }
+  ],
+  "history": [
+    "New to the immediate circle; quickly reads the room."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Sykkuno",
+  "age": 22,
+  "appearance": "Relaxed posture; quiet smile.",
+  "personality": [
+    "Calm",
+    "Wry",
+    "Observant"
+  ],
+  "interests": [
+    "Games",
+    "Low-key hangs"
+  ],
+  "relationships_summary": [
+    {
+      "character": "Andreas",
+      "details": "Linked by shared tragedy; evokes memory echoes."
+    },
+    {
+      "character": "Imane",
+      "details": "Wary empathy via Andreas' story."
+    }
+  ],
+  "history": [
+    "Shares the timeline of loss; appears as a mirror to the past."
+  ]
+}

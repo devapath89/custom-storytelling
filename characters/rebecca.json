@@ -1,0 +1,34 @@
+{
+  "name": "Rebecca",
+  "age": 20,
+  "appearance": "Short hair; glasses; comfy tees with sci‑fi prints.",
+  "personality": [
+    "Smart",
+    "Introverted",
+    "Analytical",
+    "Supportive"
+  ],
+  "interests": [
+    "Technology",
+    "Programming",
+    "Video games",
+    "Sci‑fi"
+  ],
+  "relationships_summary": [
+    {
+      "character": "Andreas",
+      "details": "Long-term supportive friend; protects him emotionally."
+    },
+    {
+      "character": "Elizabeth",
+      "details": "Enjoys her positivity; sometimes overshadowed."
+    },
+    {
+      "character": "Jasmin",
+      "details": "Respectful but distant."
+    }
+  ],
+  "history": [
+    "Steady presence during Andreas’s recovery from loss."
+  ]
+}

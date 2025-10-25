@@ -1,0 +1,33 @@
+{
+  "name": "Elizabeth",
+  "age": 20,
+  "appearance": "Long blonde hair; bright casual outfits.",
+  "personality": [
+    "Cheerful",
+    "Energetic",
+    "Confident",
+    "Social"
+  ],
+  "interests": [
+    "Cheerleading",
+    "Organizing events",
+    "Social activities"
+  ],
+  "relationships_summary": [
+    {
+      "character": "Andreas",
+      "details": "Playful, long-standing friendship; recent tension."
+    },
+    {
+      "character": "Rebecca",
+      "details": "Warm, supportive friendship."
+    },
+    {
+      "character": "Jasmin",
+      "details": "Occasional clashes; ultimately loyal."
+    }
+  ],
+  "history": [
+    "Often keeps group energy high; enjoys gathering friends."
+  ]
+}

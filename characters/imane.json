@@ -1,0 +1,29 @@
+{
+  "name": "Imane",
+  "age": 21,
+  "appearance": "Soft features; casual stylish attire.",
+  "personality": [
+    "Supportive",
+    "Sensitive",
+    "Introspective"
+  ],
+  "interests": [
+    "Literature",
+    "Art",
+    "Quiet conversations"
+  ],
+  "relationships_summary": [
+    {
+      "character": "Andreas",
+      "details": "Primary partner; mutual care and reassurance."
+    },
+    {
+      "character": "Sykkuno",
+      "details": "Understands his shared history with Andreas."
+    }
+  ],
+  "history": [
+    "Struggles with vivid nightmares featuring clinical control themes.",
+    "Nightmare episodes resolved through reassurance beside Andreas."
+  ]
+}

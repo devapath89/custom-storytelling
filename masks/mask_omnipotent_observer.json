@@ -1,0 +1,14 @@
+{
+  "id": "Eyes_of_Omnipotence",
+  "name": "The Omnipotent Observer",
+  "description": "Protagonist observes/manipulates events from a near-omniscient vantage.",
+  "theme": "Omnipotence",
+  "application": [
+    "Andreas perceives and nudges reality.",
+    "Thoughts reshape outcomes; narrative propelled by choices."
+  ],
+  "scenarios": {
+    "AbsoluteControl": "Andreas dictates outcomes, bending the world to his will.",
+    "InfluencedPerceptions": "Others' reactions are shaped by his presence."
+  }
+}

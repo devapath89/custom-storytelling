@@ -1,0 +1,24 @@
+{
+  "name": "TinaKitten",
+  "age": 22,
+  "appearance": "Playful expression; cozy chic style.",
+  "personality": [
+    "Playful",
+    "Mischievous",
+    "Warm"
+  ],
+  "interests": [
+    "Art",
+    "Games",
+    "Cozy drama"
+  ],
+  "relationships_summary": [
+    {
+      "character": "Group",
+      "details": "Brings levity; curious about storm energy."
+    }
+  ],
+  "history": [
+    "Leans into tension with humor."
+  ]
+}

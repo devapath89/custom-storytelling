@@ -1,0 +1,14 @@
+{
+  "id": "Echo_of_Tragedy",
+  "name": "Echo of Tragedy",
+  "description": "Shared loss binds the living to the past.",
+  "theme": "Trauma",
+  "application": [
+    "Presence of certain people triggers memory echoes.",
+    "Explores grief, coping, and forward motion."
+  ],
+  "scenarios": {
+    "Memory_Trigger": "Encounters can trigger traumatic recollections.",
+    "Connection_Realization": "Shared loss deepens understanding."
+  }
+}

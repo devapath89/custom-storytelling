@@ -1,0 +1,122 @@
+{
+  "generated_at": "2025-10-25T13:43:29Z",
+  "counts": {
+    "masks": 4,
+    "characters": 8,
+    "memories": 7,
+    "relationships": 1,
+    "other": 2
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "2cb23eaf6c55c1dca192314d5dde8e78accea23a12280002e1aee6331224263f",
+      "bytes": 791
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "cf5beab124f1007ed8526d01ae8779876f2f974ec4ba148ecef4875f9c1c8a74",
+      "bytes": 146
+    },
+    {
+      "path": "masks/mask_the_convergence.json",
+      "sha256": "b899402f1418b5819bad88ada8ded739d6ecc081d9ee352ad2f21961a87cdf78",
+      "bytes": 586
+    },
+    {
+      "path": "masks/mask_omnipotent_observer.json",
+      "sha256": "8d8ada45be956ca7dbd6257d1fccf7be64cbc96db794db306a3b27e863ed0699",
+      "bytes": 505
+    },
+    {
+      "path": "masks/mask_dream_weaver.json",
+      "sha256": "81a304d882ac3927140371181bbebe82a6a5825cfd1ce114e51332400fa4037a",
+      "bytes": 471
+    },
+    {
+      "path": "masks/mask_echo_of_tragedy.json",
+      "sha256": "a50400c63721b25aea11fbba02dbf426cc88291deff7cbab6b241c72eac2a549",
+      "bytes": 435
+    },
+    {
+      "path": "characters/andreas.json",
+      "sha256": "2e495767b1753b0e728ae77e5e35cea09297c00438c37ac568f967b8ebd8d77c",
+      "bytes": 1003
+    },
+    {
+      "path": "characters/imane.json",
+      "sha256": "a72e61a8210fdbb806519c9196e2276eb1c1bed36c2d22524f5dcbadf040e0ce",
+      "bytes": 659
+    },
+    {
+      "path": "characters/elizabeth.json",
+      "sha256": "c3166bb9f9b99b6192ad07c47837ab8084f5c0516d23dea1593c20bb351e7caa",
+      "bytes": 695
+    },
+    {
+      "path": "characters/rebecca.json",
+      "sha256": "070a056f58f1b68b42019c1298b7205834b990921c718de7b5d14e138ac5c4b2",
+      "bytes": 720
+    },
+    {
+      "path": "characters/jasmin.json",
+      "sha256": "bd3f3345c2eda0b055d3f0a5699e0f48089bb0bea067bc846e31ab669feb0d31",
+      "bytes": 653
+    },
+    {
+      "path": "characters/sykkuno.json",
+      "sha256": "309ff81efa8ea64c4fbdcbbfa35ffae858464439c9a2a9b5c1764102c80832fb",
+      "bytes": 527
+    },
+    {
+      "path": "characters/valk.json",
+      "sha256": "9410746fde0fb81099f136f1bcd1f2218452cea66540c0a9096d88765e6feb4f",
+      "bytes": 443
+    },
+    {
+      "path": "characters/tinakitten.json",
+      "sha256": "cbcc583a4a81d7d2877be81c93a3355ae5d23e69ca0e0e88798078400ba4193e",
+      "bytes": 420
+    },
+    {
+      "path": "memories/memory_childhood_spin_the_bottle.md",
+      "sha256": "91b6419ddca307c8a6ea9c7d532cf824f094d672766304d7360b41cbf8f220e1",
+      "bytes": 327
+    },
+    {
+      "path": "memories/memory_family_tragedy.md",
+      "sha256": "9692a7d6d31fee41776d3add9a974862b6bafceb7deea5d165b902ac826cd900",
+      "bytes": 266
+    },
+    {
+      "path": "memories/memory_echo_creation.md",
+      "sha256": "42d362d08e5e66d02cfc9ac80dfcd01fe77bbe7984704968f6745191b26d582f",
+      "bytes": 292
+    },
+    {
+      "path": "memories/memory_reveal_to_imane.md",
+      "sha256": "904f20f2e52f50512d8a45f1de961ccdbe0b737608c4adef8e0105f305a6d388",
+      "bytes": 290
+    },
+    {
+      "path": "memories/memory_imane_nightmare.md",
+      "sha256": "a6eebd5851389569e0dd8d0f494fdaea23138edc64e775e01096e2dc908dae51",
+      "bytes": 300
+    },
+    {
+      "path": "memories/memory_reconciliation_imane.md",
+      "sha256": "624c2c8c4c74b8f3f33fdacf46a26fd53dfefa67f0ef493aab6728c7b2ac9ba5",
+      "bytes": 270
+    },
+    {
+      "path": "memories/memory_current_game_night.md",
+      "sha256": "28e2fe825317bc17c67fddd04750bb37603087a141917aaffe89d6e854355afe",
+      "bytes": 388
+    },
+    {
+      "path": "relationships/relationships.yaml",
+      "sha256": "3076c8ba2a2e4914c413816cd352894200ec80aa974d42a0b451b874c16ba153",
+      "bytes": 4366
+    }
+  ]
+}

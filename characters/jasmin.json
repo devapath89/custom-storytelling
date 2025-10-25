@@ -1,0 +1,32 @@
+{
+  "name": "Jasmin",
+  "age": 20,
+  "appearance": "Long black hair; bold makeup; gothic outfits.",
+  "personality": [
+    "Mysterious",
+    "Independent",
+    "Reflective"
+  ],
+  "interests": [
+    "Rock/metal",
+    "Poetry",
+    "Writing"
+  ],
+  "relationships_summary": [
+    {
+      "character": "Andreas",
+      "details": "Seeking redemption for past harms."
+    },
+    {
+      "character": "Elizabeth",
+      "details": "Teasing friction; underlying care."
+    },
+    {
+      "character": "Rebecca",
+      "details": "Acknowledges intelligence; keeps distance."
+    }
+  ],
+  "history": [
+    "Past actions strained bonds; actively mending."
+  ]
+}

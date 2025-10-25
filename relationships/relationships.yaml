@@ -1,0 +1,153 @@
+relationships:
+  Andreas:
+    Imane:
+      affinity: 0.95
+      drift_weight: 0.05
+      reciprocity_index: 0.98
+      contagion_chain: [shared_trauma, emotional_support]
+      notes: Deep connection forged through revelation and care.
+    Rebecca:
+      affinity: 0.80
+      drift_weight: 0.10
+      reciprocity_index: 0.75
+      contagion_chain: [shared_history, intellectual_bond]
+      notes: Long-standing ally; protective and steady.
+    Elizabeth:
+      affinity: 0.78
+      drift_weight: 0.08
+      reciprocity_index: 0.79
+      contagion_chain: [childhood_friendship, awkward_moments]
+      notes: Playful bond; mild tension after recent reveals.
+    Jasmin:
+      affinity: 0.50
+      drift_weight: 0.12
+      reciprocity_index: 0.55
+      contagion_chain: [mending, caution]
+      notes: Past harms acknowledged; path of repair.
+    Sykkuno:
+      affinity: -0.10
+      drift_weight: 0.20
+      reciprocity_index: 0.40
+      contagion_chain: [memory_trigger]
+      notes: Shared tragedy echoes complicate present calm.
+  Imane:
+    Andreas:
+      affinity: 0.96
+      drift_weight: 0.05
+      reciprocity_index: 0.98
+      contagion_chain: [mutual_care, reassurance]
+      notes: Primary partner; safety after nightmares.
+    Sykkuno:
+      affinity: 0.30
+      drift_weight: 0.25
+      reciprocity_index: 0.30
+      contagion_chain: [shared_tragedy_awareness, recent_confusion]
+      notes: Wariness tempered by empathy.
+    Elizabeth:
+      affinity: 0.70
+      drift_weight: 0.10
+      reciprocity_index: 0.75
+      contagion_chain: [group_warmth]
+      notes: Easy rapport; cheerful buffer.
+    Rebecca:
+      affinity: 0.60
+      drift_weight: 0.15
+      reciprocity_index: 0.65
+      contagion_chain: [group_dynamics]
+      notes: Mutual respect; occasional distance.
+    Jasmin:
+      affinity: 0.55
+      drift_weight: 0.12
+      reciprocity_index: 0.58
+      contagion_chain: [intrigue]
+      notes: Curious but cautious.
+  Elizabeth:
+    Andreas:
+      affinity: 0.78
+      drift_weight: 0.08
+      reciprocity_index: 0.79
+      contagion_chain: [childhood_friendship]
+      notes: Lively glue of the group.
+    Rebecca:
+      affinity: 0.82
+      drift_weight: 0.06
+      reciprocity_index: 0.86
+      contagion_chain: [shared_academics, mutual_support]
+      notes: Strong co-support network.
+    Jasmin:
+      affinity: 0.75
+      drift_weight: 0.07
+      reciprocity_index: 0.78
+      contagion_chain: [history, occasional_clash]
+      notes: Sparks but solidarity.
+    Sykkuno:
+      affinity: 0.60
+      drift_weight: 0.20
+      reciprocity_index: 0.65
+      contagion_chain: [new_acquaintance, curiosity]
+      notes: Tentative rapport.
+  Rebecca:
+    Andreas:
+      affinity: 0.85
+      drift_weight: 0.08
+      reciprocity_index: 0.72
+      contagion_chain: [shared_history]
+      notes: Quiet watchdog for his well-being.
+    Elizabeth:
+      affinity: 0.82
+      drift_weight: 0.06
+      reciprocity_index: 0.86
+      contagion_chain: [study_buddies]
+      notes: Safe harbor friendship.
+    Jasmin:
+      affinity: 0.62
+      drift_weight: 0.10
+      reciprocity_index: 0.60
+      contagion_chain: [repairing]
+      notes: Hopeful truce.
+  Jasmin:
+    Andreas:
+      affinity: 0.55
+      drift_weight: 0.12
+      reciprocity_index: 0.58
+      contagion_chain: [atonement]
+      notes: Careful steps toward trust.
+    Elizabeth:
+      affinity: 0.70
+      drift_weight: 0.09
+      reciprocity_index: 0.72
+      contagion_chain: [banter]
+      notes: Barbed jokes, real care.
+    Rebecca:
+      affinity: 0.60
+      drift_weight: 0.12
+      reciprocity_index: 0.60
+      contagion_chain: [respect_distance]
+      notes: Mutual caution.
+  Sykkuno:
+    Andreas:
+      affinity: 0.10
+      drift_weight: 0.18
+      reciprocity_index: 0.40
+      contagion_chain: [echoes_of_loss]
+      notes: Shared ghosts, living present.
+    Imane:
+      affinity: 0.40
+      drift_weight: 0.20
+      reciprocity_index: 0.45
+      contagion_chain: [context_via_Andreas]
+      notes: Gentle empathy.
+  Valk:
+    Group:
+      affinity: 0.65
+      drift_weight: 0.10
+      reciprocity_index: 0.70
+      contagion_chain: [observer_mode]
+      notes: Cool-headed integration.
+  TinaKitten:
+    Group:
+      affinity: 0.72
+      drift_weight: 0.10
+      reciprocity_index: 0.75
+      contagion_chain: [levity]
+      notes: Mood-lightener with curious streak.

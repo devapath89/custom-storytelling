@@ -1,0 +1,41 @@
+{
+  "name": "Andreas",
+  "age": 21,
+  "appearance": "Calm posture; thoughtful gaze.",
+  "personality": [
+    "Protective",
+    "Analytical",
+    "Resilient"
+  ],
+  "interests": [
+    "Problem-solving",
+    "Quiet nights with friends"
+  ],
+  "relationships_summary": [
+    {
+      "character": "Imane",
+      "details": "Deep bond rooted in shared vulnerability; comfort after nightmares."
+    },
+    {
+      "character": "Rebecca",
+      "details": "Analytical ally and long-time supporter."
+    },
+    {
+      "character": "Elizabeth",
+      "details": "Playful friendship; occasional tension due to recent revelations."
+    },
+    {
+      "character": "Jasmin",
+      "details": "Complicated history; wary respect."
+    },
+    {
+      "character": "Sykkuno",
+      "details": "Connected via past tragedy; emotional echoes."
+    }
+  ],
+  "history": [
+    "Family lost in a car accident five years ago.",
+    "Created Echo as a coping mechanism.",
+    "Recently opened up to Imane about his past."
+  ]
+}

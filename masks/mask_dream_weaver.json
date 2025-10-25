@@ -1,0 +1,14 @@
+{
+  "id": "Dream_Weaver",
+  "name": "Dream Weaver",
+  "description": "Imane’s subconscious fears and desires surface via nightmares.",
+  "theme": "Nightmares",
+  "application": [
+    "Dreams reveal unconscious anxieties.",
+    "Nightmares influence waking behavior and decisions."
+  ],
+  "scenarios": {
+    "Nightmare_Revelation": "Dreams reveal truths/fears involving Andreas and others.",
+    "WakeUp_Realization": "Post-dream processing leads to realizations."
+  }
+}
