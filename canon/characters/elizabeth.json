@@ -1,0 +1,34 @@
+{
+  "name": "Elizabeth",
+  "age": 20,
+  "appearance": "Long blonde hair often tied in a ponytail; trendy sportswear and bright casual outfits.",
+  "personality": [
+    "Cheerful",
+    "Energetic",
+    "Confident",
+    "Social"
+  ],
+  "interests": [
+    "Cheerleading",
+    "Organizing events",
+    "Social activities"
+  ],
+  "relationships": [
+    {
+      "character": "Andreas",
+      "details": "Playful friendship, sometimes with moments of unexpected tension due to recent intimate revelations involving Andreas."
+    },
+    {
+      "character": "Jasmin",
+      "details": "Casual friendship; occasionally teases Jasmin but generally gets along well."
+    },
+    {
+      "character": "Rebecca",
+      "details": "Warm and supportive friendship; enjoys Rebecca's unique perspective."
+    }
+  ],
+  "history": [
+    "Enthusiastic about gatherings and maintaining positivity in friendships.",
+    "Recent dreams have hinted at latent powers within her, possibly tied to a family legacy."
+  ]
+}

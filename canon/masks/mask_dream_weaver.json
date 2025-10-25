@@ -1,0 +1,14 @@
+{
+  "name": "Dream Weaver",
+  "description": "A mask representing Imane's subconscious fears and desires, manifested through nightmares.",
+  "theme": "Nightmares",
+  "application": [
+    "Imane's dreams reveal her deepest anxieties and conflicts.",
+    "Her nightmares influence her waking behaviors and decisions.",
+    "The narrative explores her internal fears through vivid, sometimes horrifying scenarios."
+  ],
+  "scenarios": {
+    "Nightmare_Revelation": "Dreams reveal unconscious truths and fears, often involving Andreas and other significant figures.",
+    "WakeUp_Realization": "Upon waking, Imane processes these dreams, sometimes leading to realizations about her relationship with Andreas."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Jasmin",
+  "age": 20,
+  "appearance": "Long black hair, bold eye makeup, distinctive gothic style.",
+  "personality": [
+    "Mysterious",
+    "Independent",
+    "Challenging",
+    "Reflective"
+  ],
+  "interests": [
+    "Rock/metal music",
+    "Reading poetry",
+    "Writing"
+  ],
+  "relationships": [
+    {
+      "character": "Andreas",
+      "details": "Historically manipulative but now seeking redemption; observes with cautious respect."
+    },
+    {
+      "character": "Elizabeth",
+      "details": "Occasional friction with Elizabeth’s cheerfulness yet maintains a distant friendship."
+    },
+    {
+      "character": "Rebecca",
+      "details": "Acknowledges Rebecca’s intelligence; past actions complicated their bond and she is working to rectify mistakes."
+    },
+    {
+      "character": "Kylie",
+      "details": "Consults Kylie for help regarding Andreas; Kylie’s manipulative tendencies add pressure to the group dynamics."
+    }
+  ],
+  "history": [
+    "Previously involved in actions that harmed Rebecca and Andreas; now pursuing amends.",
+    "Frequently adopts contrarian stances as a challenge to norms and expectations."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "The Omnipotent Observer",
+  "description": "A mask where the protagonist observes and manipulates events from an omnipotent perspective.",
+  "theme": "Omnipotence",
+  "application": [
+    "Andreas perceives and manipulates reality with absolute authority.",
+    "His thoughts reshape the world, influencing characters and events.",
+    "The narrative is driven by his decisions and desires."
+  ],
+  "scenarios": {
+    "AbsoluteControl": "Andreas dictates outcomes, bending the world to his will.",
+    "InfluencedPerceptions": "Characters' actions and reactions are shaped by Andreas' presence."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "The Convergence",
+  "description": "A mask of converging plotlines and intertwined fates.",
+  "theme": "Destiny",
+  "application": [
+    "Each character's story arc intersects at a single pivotal moment.",
+    "Memories and decisions ripple through time, impacting all characters.",
+    "Shared traumas and experiences bind characters together."
+  ],
+  "scenarios": {
+    "KeyInteractions": "Characters' decisions have cascading effects on others' lives.",
+    "CollectiveTrauma": "Shared traumatic events create deep emotional ties among characters."
+  }
+}

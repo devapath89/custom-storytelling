@@ -1,0 +1,35 @@
+{
+  "name": "Rebecca",
+  "age": 20,
+  "appearance": "Short hair, glasses, comfortable casual wear often featuring sci-fi or anime graphics.",
+  "personality": [
+    "Smart",
+    "Introverted",
+    "Analytical",
+    "Supportive"
+  ],
+  "interests": [
+    "Technology",
+    "Programming",
+    "Video games",
+    "Sci-fi novels"
+  ],
+  "relationships": [
+    {
+      "character": "Andreas",
+      "details": "Deep intellectual connection and supportive friendship; aware of Andreas’s traumatic past and abilities; often offers comfort and understanding."
+    },
+    {
+      "character": "Elizabeth",
+      "details": "Appreciates Elizabeth’s positive energy but sometimes feels overshadowed by her outgoing nature."
+    },
+    {
+      "character": "Jasmin",
+      "details": "Respectful friendship, sometimes distant due to differing temperaments."
+    }
+  ],
+  "history": [
+    "A consistent, supportive friend to Andreas since childhood, especially after his family’s loss.",
+    "Approaches Andreas’s 'omnipotent' role with curiosity grounded in reason."
+  ]
+}

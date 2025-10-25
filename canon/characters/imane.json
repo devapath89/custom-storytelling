@@ -1,0 +1,30 @@
+{
+  "name": "Imane",
+  "age": 21,
+  "appearance": "Soft, expressive features; casual yet stylish attire.",
+  "personality": [
+    "Loving",
+    "Supportive",
+    "Sensitive",
+    "Introspective"
+  ],
+  "interests": [
+    "Literature",
+    "Art",
+    "Deep conversations"
+  ],
+  "relationships": [
+    {
+      "character": "Andreas",
+      "details": "Deeply committed; prioritizes Andreas’s well-being and seeks to reassure him."
+    },
+    {
+      "character": "Sykkuno",
+      "details": "Connected via Andreas and a shared awareness of past tragedy."
+    }
+  ],
+  "history": [
+    "Experiences disturbing nightmares involving Andreas and Sykkuno.",
+    "Has been sleeping beside Andreas for comfort after waking from nightmares."
+  ]
+}

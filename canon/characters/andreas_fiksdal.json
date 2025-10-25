@@ -1,0 +1,21 @@
+{
+  "name": "Andreas Fiksdal",
+  "relationships": [
+    {
+      "character": "Rebecca",
+      "details": "A long-standing friendship marked by mutual respect and intelligence-sharing. Andreas values Rebecca's analytical mind and supportive nature."
+    },
+    {
+      "character": "Elizabeth",
+      "details": "A playful, close friendship characterized by light-hearted banter and shared history. Recently touched by the revelation of Andreas’s intimate moments with others, leading to brief moments of tension."
+    },
+    {
+      "character": "Jasmin",
+      "details": "Jasmin once caused harm, seeking redemption now, interacting cautiously, trying to mend past wrongs while avoiding direct confrontation."
+    }
+  ],
+  "history": [
+    "Experienced a traumatic loss when his family died in a car accident. Created Echo to preserve their memory.",
+    "Revealed the night of his family’s death to Imane, explaining Echo’s origins as a coping mechanism. Seeks understanding and connection with Imane, who shares a sympathetic connection due to her own losses linked to Andreas’s past."
+  ]
+}

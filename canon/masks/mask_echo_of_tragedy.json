@@ -1,0 +1,14 @@
+{
+  "name": "Echo of Tragedy",
+  "description": "A mask representing Sykkuno's connection to the past tragedy, symbolizing the shared loss and memory.",
+  "theme": "Trauma",
+  "application": [
+    "Sykkuno's presence evokes memories of loss and tragedy.",
+    "His character serves as a mirror to the past, reflecting Andreas’s unresolved emotions.",
+    "The narrative uses Sykkuno to explore themes of grief and moving forward."
+  ],
+  "scenarios": {
+    "Memory_Trigger": "Encounters with Sykkuno can trigger memories of Andreas’s family’s death, affecting his emotional state.",
+    "Connection_Realization": "Imane’s revelation of their shared tragedy deepens her understanding of Andreas’s past and present emotional landscape."
+  }
+}

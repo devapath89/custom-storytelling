@@ -1,0 +1,22 @@
+{
+  "export_type": "Fantasia Uncompressed",
+  "paths": {
+    "masks": [
+      "/mnt/data/fantasia_export_uncompressed/masks/mask_dream_weaver.json",
+      "/mnt/data/fantasia_export_uncompressed/masks/mask_echo_of_tragedy.json",
+      "/mnt/data/fantasia_export_uncompressed/masks/mask_narrative_convergence.json",
+      "/mnt/data/fantasia_export_uncompressed/masks/mask_omnipotent_observer.json"
+    ],
+    "characters": [
+      "/mnt/data/fantasia_export_uncompressed/characters/andreas_fiksdal.json",
+      "/mnt/data/fantasia_export_uncompressed/characters/elizabeth.json",
+      "/mnt/data/fantasia_export_uncompressed/characters/imane.json",
+      "/mnt/data/fantasia_export_uncompressed/characters/jasmin.json",
+      "/mnt/data/fantasia_export_uncompressed/characters/rebecca.json",
+      "/mnt/data/fantasia_export_uncompressed/characters/sykkuno.json",
+      "/mnt/data/fantasia_export_uncompressed/characters/tinakitten.status.json",
+      "/mnt/data/fantasia_export_uncompressed/characters/valk.status.json"
+    ]
+  },
+  "notes": "No ZIP per operator instruction. Memories pending `(Deliver Memories)` step."
+}

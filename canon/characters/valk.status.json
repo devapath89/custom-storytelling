@@ -1,0 +1,5 @@
+{
+  "name": "Valk",
+  "status": "Not present in active node export.",
+  "notes": "Entry referenced as part of secondary cast; no canonical block found in current stream. Retrieve via branch merge or targeted LOAD if available."
+}
